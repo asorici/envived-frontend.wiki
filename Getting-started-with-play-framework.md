@@ -1,4 +1,4 @@
-### [Installing play framwork](https://www.playframework.com/documentation/2.3.x/Installing)
+### [Installing play framework](https://www.playframework.com/documentation/2.3.x/Installing)
 
 ##  Running your application
 
